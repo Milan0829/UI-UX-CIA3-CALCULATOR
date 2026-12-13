@@ -10,15 +10,16 @@ body {
   justify-content: center;
   align-items: center;
   min-height: 100vh;
-  background-color: #dcfce7;
+  background-color: #dbeafe;
 }
 
 .calculator {
   width: 320px;
-  background-color: #14281d;
+  background-color: #172554;
   padding: 20px;
   border-radius: 16px;
-  box-shadow: 0 12px 30px rgba(20, 40, 29, 0.25);
+  box-shadow: 0 12px 30px rgba(23, 37, 84, 0.25);
+}
 .header {
   display: flex;
   justify-content: space-between;
